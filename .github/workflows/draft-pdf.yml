@@ -3,8 +3,8 @@ name: Draft PDF
 on:
   push:
     paths:
-      - 'manuscript/**'
-      - 'images/**'
+      - 'manuscript/paper.md'
+      - 'manuscript/paper.bib'
       - '.github/workflows/draft-pdf.yml'
   # This adds the manual "Run workflow" button
   workflow_dispatch: 
@@ -23,7 +23,7 @@ jobs:
       - name: Build draft PDF
         uses: openjournals/openjournals-draft-action@master
         with:
-          journal: joss
+          journal: jose
           paper-path: manuscript/paper.md
 
       - name: Upload
