@@ -55,7 +55,7 @@ Earlier versions of **bgc-argo-tutorials** were presented at the Japan Geoscienc
 * **Lesson 5**: Interpolate vertically the data filtered in Lesson 4 using a uniform grid.
 * **Lesson 6**: Derive additional oceanographic variables from temperature, salinity, and pressure data interpolated in Lesson 5. Specifically, these variables are mixed layer depth, potential density anomaly, spiciness, and oxygen saturation concentration.
 
-In the future, we aim to provide more lessons as new post-processing procedures and parameterizations for deriving additional variables are established by the BGC-Argo community. An active expansion of the tutorial material is similarly done by other existing tools, such as the inclusion of [BGC-Argo tutorials](https://euroargodev.github.io/argoonlineschool/Lessons/L03_UsingArgoData/Chapter35a_BGC.html) by the Argo Online School [@gonzalez-santana_argo_2024]. Together, we contribute to new use cases of BGC-Argo data and advance knowledge on biogeochemical oceanography. 
+In the future, we aim to provide more lessons as new post-processing procedures and parameterizations for deriving additional variables are established by the BGC-Argo community. An active expansion of the tutorial material is similarly done by other existing tools, such as the inclusion of [the BGC-Argo section](https://euroargodev.github.io/argoonlineschool/Lessons/L03_UsingArgoData/Chapter35a_BGC.html) in the Argo Online School [@gonzalez-santana_argo_2024]. Together, we contribute to new use cases of BGC-Argo data and advance knowledge on biogeochemical oceanography. 
 
 # Acknowledgements
 
